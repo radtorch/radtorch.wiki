@@ -1,0 +1,54 @@
+# RADTorch Version 1.0.0 QA Progress
+
+## Image Classification Pipeline
+|    | test_model   | test_loss        | test_optim   | result   |
+|---:|:-------------|:-----------------|:-------------|:---------|
+|  0 | vgg16        | NLLLoss          | Adam         | PASS     |
+|  1 | vgg16        | NLLLoss          | ASGD         | PASS     |
+|  2 | vgg16        | NLLLoss          | RMSprop      | PASS     |
+|  3 | vgg16        | NLLLoss          | SGD          | PASS     |
+|  4 | vgg16        | CrossEntropyLoss | Adam         | PASS     |
+|  5 | vgg16        | CrossEntropyLoss | ASGD         | PASS     |
+|  6 | vgg16        | CrossEntropyLoss | RMSprop      | PASS     |
+|  7 | vgg16        | CrossEntropyLoss | SGD          | PASS     |
+|  8 | vgg19        | NLLLoss          | Adam         | PASS     |
+|  9 | vgg19        | NLLLoss          | ASGD         | PASS     |
+| 10 | vgg19        | NLLLoss          | RMSprop      | PASS     |
+| 11 | vgg19        | NLLLoss          | SGD          | PASS     |
+| 12 | vgg19        | CrossEntropyLoss | Adam         | PASS     |
+| 13 | vgg19        | CrossEntropyLoss | ASGD         | PASS     |
+| 14 | vgg19        | CrossEntropyLoss | RMSprop      | PASS     |
+| 15 | vgg19        | CrossEntropyLoss | SGD          | PASS     |
+| 16 | resnet50     | NLLLoss          | Adam         | PASS     |
+| 17 | resnet50     | NLLLoss          | ASGD         | PASS     |
+| 18 | resnet50     | NLLLoss          | RMSprop      | PASS     |
+| 19 | resnet50     | NLLLoss          | SGD          | PASS     |
+| 20 | resnet50     | CrossEntropyLoss | Adam         | PASS     |
+| 21 | resnet50     | CrossEntropyLoss | ASGD         | PASS     |
+| 22 | resnet50     | CrossEntropyLoss | RMSprop      | PASS     |
+| 23 | resnet50     | CrossEntropyLoss | SGD          | PASS     |
+| 24 | resnet101    | NLLLoss          | Adam         | PASS     |
+| 25 | resnet101    | NLLLoss          | ASGD         | PASS     |
+| 26 | resnet101    | NLLLoss          | RMSprop      | PASS     |
+| 27 | resnet101    | NLLLoss          | SGD          | PASS     |
+| 28 | resnet101    | CrossEntropyLoss | Adam         | PASS     |
+| 29 | resnet101    | CrossEntropyLoss | ASGD         | PASS     |
+| 30 | resnet101    | CrossEntropyLoss | RMSprop      | PASS     |
+| 31 | resnet101    | CrossEntropyLoss | SGD          | PASS     |
+| 32 | resnet152    | NLLLoss          | Adam         | PASS     |
+| 33 | resnet152    | NLLLoss          | ASGD         | PASS     |
+| 34 | resnet152    | NLLLoss          | RMSprop      | PASS     |
+| 35 | resnet152    | NLLLoss          | SGD          | PASS     |
+| 36 | resnet152    | CrossEntropyLoss | Adam         | PASS     |
+| 37 | resnet152    | CrossEntropyLoss | ASGD         | PASS     |
+| 38 | resnet152    | CrossEntropyLoss | RMSprop      | PASS     |
+| 39 | resnet152    | CrossEntropyLoss | SGD          | PASS     |
+| 39 | resnet152    | CrossEntropyLoss | SGD          | PASS     |
+|  40 | inception_v3        | NLLLoss          | Adam         | PENDING     |
+|  41 | inception_v3        | NLLLoss          | ASGD         | PENDING     |
+|  42 | inception_v3        | NLLLoss          | RMSprop      | PENDING     |
+|  43 | inception_v3        | NLLLoss          | SGD          | PENDING     |
+|  44 | inception_v3        | CrossEntropyLoss | Adam         | PENDING     |
+|  45 | inception_v3        | CrossEntropyLoss | ASGD         | PENDING     |
+|  46 | inception_v3        | CrossEntropyLoss | RMSprop      | PENDING     |
+|  47 | inception_v3        | CrossEntropyLoss | SGD          | PENDING     |
